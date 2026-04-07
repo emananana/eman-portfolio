@@ -501,3 +501,19 @@ body {
     max-height: 180px;
   }
 }
+
+.telemetry-panel {
+  position: absolute;
+  bottom: 4.5rem;
+  left: 2rem;
+
+  font-size: 0.75rem;
+  color: #cfffbe;
+  letter-spacing: 0.08em;
+
+  background: rgba(5, 18, 18, 0.5);
+  border: 1px solid rgba(122, 255, 72, 0.18);
+  padding: 0.8rem;
+
+  box-shadow: 0 0 14px rgba(122, 255, 72, 0.05);
+}
